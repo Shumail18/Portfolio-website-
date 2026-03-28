@@ -14,7 +14,7 @@ export default function AnimatedHero() {
                 initial={{ y: 50, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
-                className="absolute w-64 md:w-80 glass-card rounded-2xl p-4 shadow-2xl rounded-xl border border-foreground/10 z-10 bg-background/80"
+                className="absolute w-56 md:w-80 glass-card rounded-2xl p-4 shadow-2xl border border-foreground/10 z-10 bg-background/80"
             >
                 <div className="flex items-center justify-between mb-4 border-b border-foreground/10 pb-3">
                     <div className="flex items-center gap-2">
@@ -62,7 +62,7 @@ export default function AnimatedHero() {
                     y: { duration: 4, repeat: Infinity, ease: "easeInOut" },
                     opacity: { duration: 0.5, delay: 0.8 }
                 }}
-                className="absolute -left-4 md:-left-12 top-1/4 glass-card p-3 rounded-xl shadow-lg z-20 flex items-center gap-3 bg-background/90"
+                className="absolute left-0 md:-left-12 top-1/4 glass-card p-3 rounded-xl shadow-lg z-20 flex items-center gap-3 bg-background/90"
             >
                 <div className="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center">
                     <TrendingUp className="w-5 h-5 text-accent" />
@@ -83,7 +83,7 @@ export default function AnimatedHero() {
                     y: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 },
                     opacity: { duration: 0.5, delay: 1 }
                 }}
-                className="absolute -right-4 md:-right-8 bottom-1/4 glass-card p-3 rounded-xl shadow-lg z-20 flex items-center gap-3 bg-background/90"
+                className="absolute right-0 md:-right-8 bottom-1/4 glass-card p-3 rounded-xl shadow-lg z-20 flex items-center gap-3 bg-background/90"
             >
                 <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
                     <BarChart3 className="w-5 h-5 text-primary" />

@@ -117,7 +117,7 @@ export default function LiveWorkShowcase() {
                                     </div>
 
                                     {/* Floating Mobile Mockup */}
-                                    <div className="absolute -right-6 -bottom-6 w-32 md:w-48 aspect-[9/19] rounded-[2rem] shadow-2xl border-4 overflow-hidden z-10 transition-transform duration-700 delay-100 group-hover:-translate-y-4 group-hover:-translate-x-4 bg-white border-white flex flex-col">
+                                    <div className="absolute -right-2 md:-right-6 -bottom-4 md:-bottom-6 w-24 md:w-48 aspect-[9/19] rounded-[2rem] shadow-2xl border-4 overflow-hidden z-10 transition-transform duration-700 delay-100 group-hover:-translate-y-4 group-hover:-translate-x-4 bg-white border-white flex flex-col">
                                         {/* Camera Notch Area */}
                                         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-4 bg-white rounded-b-xl z-20 flex justify-center pt-1">
                                             <div className="w-1/2 h-1 bg-foreground/10 rounded-full" />
